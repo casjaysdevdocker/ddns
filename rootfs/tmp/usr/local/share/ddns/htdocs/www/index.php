@@ -21,6 +21,23 @@
   <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/js/bootstrap.min.js" async defer></script>
   <!-- Begin Main Site -->
   <title>Dynamic DNS Server</title>
+  <style>
+    /* Accent colors readable on the dark background. */
+    :root {
+      --accent: #8ab4f8;
+      --accent-warm: #ffd166;
+      --accent-alt: #ff9ad5;
+    }
+    .text-accent {
+      color: var(--accent);
+    }
+    .text-accent-warm {
+      color: var(--accent-warm);
+    }
+    .text-accent-alt {
+      color: var(--accent-alt);
+    }
+  </style>
 </head>
 
 <!-- Begin Body -->
@@ -70,7 +87,7 @@
     <!-- End Casjays Developments Footer -->
 
     <!-- Begin theme Code -->
-    <div class="text-center" style="color: royalblue;">
+    <div class="text-center text-accent">
       <br />
       Made with 💜💜💜💜💜💜 by <br />
       <a href="http://github.com/casjay" target="_blank" rel="noopener">Jason M. Hempstead (Casjay)</a>
@@ -81,7 +98,7 @@
     <!-- End theme Code -->
 
     <!-- Begin last updated -->
-    <span style="color: skyblue;">Last update on: 11/12/2021</span>
+    <span class="text-accent-warm">Last update on: 11/12/2021</span>
     <!-- End last updated -->
 
     <!-- Begin Google Track -->
@@ -126,6 +143,17 @@
           .cc-window.cc-floating .cc-compliance {
             flex: 0 0 auto;
           }
+        }
+        /* Keep cookie banner button labels on one line. */
+        .cc-window .cc-compliance {
+          gap: 0.5rem;
+          flex-wrap: wrap;
+          justify-content: center;
+        }
+        .cc-window .cc-compliance .cc-btn {
+          flex: 0 0 auto;
+          white-space: nowrap;
+          min-width: 6rem;
         }
       </style>
       <script src="https://cdnjs.cloudflare.com/ajax/libs/cookieconsent2/3.0.3/cookieconsent.min.js"></script>
